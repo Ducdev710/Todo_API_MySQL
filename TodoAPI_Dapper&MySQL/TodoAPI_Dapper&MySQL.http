@@ -1,0 +1,6 @@
+@TodoAPI_Dapper_MySQL_HostAddress = http://localhost:5063
+
+GET {{TodoAPI_Dapper_MySQL_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

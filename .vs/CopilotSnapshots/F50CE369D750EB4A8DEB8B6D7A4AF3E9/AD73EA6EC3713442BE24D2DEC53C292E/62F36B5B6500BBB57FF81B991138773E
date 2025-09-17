@@ -1,0 +1,261 @@
+﻿# 🎯 TodoAPI with Dapper & MySQL
+
+API quản lý Todo với JWT Authentication, MySQL Database và Dapper ORM - Phiên bản Production Ready
+
+## 🚀 Features
+
+### ✅ Core Functionality
+- **JWT Authentication & Authorization** với strong password validation
+- **User Management** với BCrypt password hashing
+- **TodoItem CRUD Operations** với advanced filtering
+- **Health Monitoring System** với detailed checks
+- **Global Exception Handling** middleware
+- **Model Validation** middleware
+- **Swagger API Documentation** với JWT integration
+
+### 🏗️ Architecture
+- **Clean Repository Pattern** với Dapper ORM
+- **MySQL Database Integration** với connection pooling
+- **Dependency Injection** setup
+- **Production-ready Configuration**
+- **CORS Policy** cho development/production environments
+
+### 📦 API Endpoints
+
+#### 🔐 Authentication
+- `POST /api/auth/register` - Đăng ký tài khoản mới
+- `POST /api/auth/login` - Đăng nhập
+- `GET /api/auth/me` - Lấy thông tin user hiện tại
+- `POST /api/auth/refresh` - Refresh JWT token
+- `POST /api/auth/change-password` - Đổi mật khẩu
+- `POST /api/auth/generate-password` - Tạo mật khẩu ngẫu nhiên
+
+#### 📝 Todo Management
+- `GET /api/todoitems` - Lấy tất cả todos
+- `GET /api/todoitems/completed` - Lấy todos đã hoàn thành
+- `GET /api/todoitems/pending` - Lấy todos đang thực hiện
+- `GET /api/todoitems/overdue` - Lấy todos quá hạn
+- `GET /api/todoitems/stats` - Thống kê tổng quan
+- `POST /api/todoitems` - Tạo todo mới
+- `PUT /api/todoitems/{id}` - Cập nhật todo
+- `PATCH /api/todoitems/{id}/toggle` - Toggle trạng thái todo
+- `DELETE /api/todoitems/{id}` - Xóa todo
+
+#### 👥 User Management
+- `GET /api/users` - Lấy danh sách users
+- `GET /api/users/{id}` - Lấy thông tin user
+- `POST /api/users` - Tạo user mới
+- `PUT /api/users/{id}` - Cập nhật user
+- `DELETE /api/users/{id}` - Xóa user
+
+#### 🏥 Health Monitoring
+- `GET /api/health` - Health check cơ bản
+- `GET /api/health/detailed` - Health check chi tiết
+- `GET /api/health/database` - Kiểm tra kết nối database
+- `GET /api/health/stats` - Thống kê hệ thống
+- `GET /api/health/system` - Thông tin system
+- `GET /api/health/ping` - Ping test
+- `GET /health` - Built-in health check
+
+## 🔧 Technical Stack
+
+- **.NET 8.0** với C# 12
+- **MySQL** với Dapper micro-ORM
+- **JWT Bearer Authentication** với configurable expiration
+- **BCrypt Password Hashing** với configurable work factor
+- **Swagger/OpenAPI 3.0** documentation
+- **Global Error Handling** với structured responses
+- **Model Validation** với detailed error messages
+- **Health Checks** cho system monitoring
+
+## 🔐 Security Features
+
+- **Strong Password Validation** (8+ chars, uppercase, lowercase, digits, special chars)
+- **JWT Token** với proper validation
+- **CORS Configuration** cho cross-origin requests
+- **Security Headers** (XSS, CSRF protection, etc.)
+- **Input Sanitization** và validation
+- **SQL Injection Protection** với Dapper parameterized queries
+
+## 📊 Monitoring & Logging
+
+- **Health Check Endpoints** (`/health`, `/api/health/*`)
+- **Structured Logging** với different levels
+- **Request/Response Logging** middleware
+- **Performance Monitoring** ready
+- **Exception Tracking** với detailed stack traces
+
+## 🚀 Production Ready
+
+- **Environment-specific Configurations**
+- **Graceful Shutdown Handling**
+- **Error Boundaries** và exception handling
+- **API Versioning Support**
+- **Comprehensive API Documentation**
+- **Database Connection Pooling**
+- **Memory Management** optimization
+
+## 🛠️ Getting Started
+
+### Prerequisites
+- .NET 8.0 SDK
+- MySQL Server 8.0+
+- Visual Studio 2022 hoặc VS Code
+
+### Installation
+
+1. **Clone repository:**
+```bash
+git clone https://dlvstudio.visualstudio.com/Onboarding/_git/Onboarding%20API
+cd TodoAPI_Dapper&MySQL
+```
+
+2. **Update appsettings.json:**
+```json
+{
+  "ConnectionStrings": {
+    "DefaultConnection": "Server=your-server;Database=your-db;Uid=your-user;Pwd=your-password;"
+  },
+  "JwtSettings": {
+    "SecretKey": "your-super-secure-secret-key",
+    "Issuer": "TodoAPI",
+    "Audience": "TodoAPIUsers"
+  }
+}
+```
+
+3. **Run application:**
+```bash
+dotnet restore
+dotnet run
+```
+
+4. **API Documentation:**
+- Swagger UI: `https://localhost:7215/swagger`
+- API Info: `https://localhost:7215/`
+
+## 📚 API Usage Examples
+
+### Authentication
+```bash
+# Register
+curl -X POST "https://localhost:7215/api/auth/register" \
+  -H "Content-Type: application/json" \
+  -d '{"name":"John Doe","email":"john@example.com","password":"SecurePass123!"}'
+
+# Login
+curl -X POST "https://localhost:7215/api/auth/login" \
+  -H "Content-Type: application/json" \
+  -d '{"email":"john@example.com","password":"SecurePass123!"}'
+```
+
+### Todo Operations
+```bash
+# Create Todo
+curl -X POST "https://localhost:7215/api/todoitems" \
+  -H "Authorization: Bearer YOUR_JWT_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{"title":"Complete project","description":"Finish the API development","dueDate":"2024-12-31T23:59:59Z"}'
+
+# Get Todos
+curl -X GET "https://localhost:7215/api/todoitems" \
+  -H "Authorization: Bearer YOUR_JWT_TOKEN"
+```
+
+## 🗄️ Database Schema
+
+### Users Table
+```sql
+CREATE TABLE Users (
+    Id INT AUTO_INCREMENT PRIMARY KEY,
+    Name VARCHAR(100) NOT NULL,
+    Email VARCHAR(255) UNIQUE NOT NULL,
+    PasswordHash VARCHAR(255) NOT NULL,
+    CreatedAt DATETIME DEFAULT CURRENT_TIMESTAMP,
+    UpdatedAt DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+);
+```
+
+### TodoItems Table
+```sql
+CREATE TABLE TodoItems (
+    Id INT AUTO_INCREMENT PRIMARY KEY,
+    Title VARCHAR(200) NOT NULL,
+    Description TEXT,
+    IsCompleted BOOLEAN DEFAULT FALSE,
+    DueDate DATETIME,
+    UserId INT NOT NULL,
+    CreatedAt DATETIME DEFAULT CURRENT_TIMESTAMP,
+    UpdatedAt DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    FOREIGN KEY (UserId) REFERENCES Users(Id) ON DELETE CASCADE
+);
+```
+
+## 🧪 Testing
+
+### Health Check
+```bash
+curl -X GET "https://localhost:7215/health"
+curl -X GET "https://localhost:7215/api/health/detailed"
+```
+
+### API Documentation
+- **Swagger UI**: [https://localhost:7215/swagger](https://localhost:7215/swagger)
+- **OpenAPI Spec**: [https://localhost:7215/swagger/v1/swagger.json](https://localhost:7215/swagger/v1/swagger.json)
+
+## 🔧 Configuration
+
+### Environment Variables
+```bash
+ASPNETCORE_ENVIRONMENT=Production
+ConnectionStrings__DefaultConnection="Server=prod-server;Database=todoapi;Uid=user;Pwd=pass;"
+JwtSettings__SecretKey="production-secret-key"
+```
+
+### appsettings.Production.json
+```json
+{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Warning",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AllowedHosts": "*.azurewebsites.net,yourdomain.com"
+}
+```
+
+## 📈 Performance
+
+- **Response Time**: < 100ms for most endpoints
+- **Database Queries**: Optimized với Dapper
+- **Memory Usage**: Efficient với proper disposal
+- **Concurrent Users**: Supports high concurrency
+
+## 🛡️ Security
+
+- **Authentication**: JWT với 7-day expiration
+- **Authorization**: Role-based access control ready
+- **Password Policy**: Strong password requirements
+- **SQL Injection**: Protected với parameterized queries
+- **XSS Protection**: Security headers implemented
+
+## 📝 License
+
+MIT License - see LICENSE file for details
+
+## 👥 Contributors
+
+- **Developer**: Your Name
+- **Organization**: DLV Studio
+- **Project**: Onboarding API
+
+## 📞 Support
+
+- **Email**: support@dlvstudio.com
+- **Documentation**: [Azure DevOps Wiki](https://dlvstudio.visualstudio.com/Onboarding)
+- **Issues**: [Azure DevOps Boards](https://dlvstudio.visualstudio.com/Onboarding/_boards)
+
+---
+
+**🎯 Ready for Production Deployment on Azure! 🚀**

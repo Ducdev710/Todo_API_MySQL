@@ -1,0 +1,33 @@
+﻿{
+  "ConnectionStrings": {
+    "DefaultConnection": "#{DatabaseConnectionString}#"
+  },
+  "JwtSettings": {
+    "SecretKey": "#{JwtSecretKey}#",
+    "Issuer": "TodoAPI-Production",
+    "Audience": "TodoAPIUsers-Production"
+  },
+  "Logging": {
+    "LogLevel": {
+      "Default": "Warning",
+      "Microsoft.AspNetCore": "Warning",
+      "Microsoft.EntityFrameworkCore": "Error",
+      "TodoAPI_Dapper_MySQL": "Information"
+    }
+  },
+  "AllowedHosts": "*.azurewebsites.net,*.dlvstudio.com,dlvstudio.com",
+  "PasswordSettings": {
+    "BCryptWorkFactor": 14,
+    "Argon2Parallelism": 8,
+    "Argon2Iterations": 4,
+    "Argon2Memory": 131072,
+    "PasswordExpirationDays": 60
+  },
+  "Cors": {
+    "AllowedOrigins": [
+      "https://*.azurewebsites.net",
+      "https://*.dlvstudio.com", 
+      "https://dlvstudio.com"
+    ]
+  }
+}

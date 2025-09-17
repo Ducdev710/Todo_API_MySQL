@@ -1,0 +1,167 @@
+﻿# Azure DevOps Pipeline for TodoAPI with Dapper & MySQL
+# This pipeline builds and deploys the TodoAPI to Azure App Service
+
+trigger:
+  branches:
+    include:
+    - main
+    - develop
+  paths:
+    include:
+    - TodoAPI_Dapper&MySQL/*
+    exclude:
+    - README.md
+    - .gitignore
+
+variables:
+  buildConfiguration: 'Release'
+  vmImageName: 'ubuntu-latest'
+  dotnetVersion: '8.x'
+  projectPath: 'TodoAPI_Dapper&MySQL'
+  
+  # Azure deployment variables (update these)
+  azureSubscription: 'Azure-Service-Connection' # Update with your service connection name
+  webAppName: 'todoapi-dlvstudio' # Update with your Azure App Service name
+  resourceGroupName: 'TodoAPI-RG' # Update with your resource group name
+
+stages:
+- stage: Build
+  displayName: 'Build Stage'
+  jobs:
+  - job: Build
+    displayName: 'Build TodoAPI'
+    pool:
+      vmImage: $(vmImageName)
+
+    steps:
+    - task: UseDotNet@2
+      displayName: 'Use .NET 8 SDK'
+      inputs:
+        packageType: 'sdk'
+        version: $(dotnetVersion)
+        
+    - task: DotNetCoreCLI@2
+      displayName: 'Restore NuGet packages'
+      inputs:
+        command: 'restore'
+        projects: '$(projectPath)/*.csproj'
+        verbosityRestore: 'Minimal'
+        
+    - task: DotNetCoreCLI@2
+      displayName: 'Build project'
+      inputs:
+        command: 'build'
+        projects: '$(projectPath)/*.csproj'
+        arguments: '--configuration $(buildConfiguration) --no-restore'
+        
+    # Optional: Run tests if you have test projects
+    # - task: DotNetCoreCLI@2
+    #   displayName: 'Run unit tests'
+    #   inputs:
+    #     command: 'test'
+    #     projects: '$(projectPath).Tests/*.csproj'
+    #     arguments: '--configuration $(buildConfiguration) --no-build --verbosity normal --collect:"XPlat Code Coverage"'
+    #   continueOnError: true
+        
+    - task: DotNetCoreCLI@2
+      displayName: 'Publish application'
+      inputs:
+        command: 'publish'
+        projects: '$(projectPath)/*.csproj'
+        arguments: '--configuration $(buildConfiguration) --output $(Build.ArtifactStagingDirectory) --no-restore'
+        zipAfterPublish: true
+        modifyOutputPath: false
+        
+    - task: PublishBuildArtifacts@1
+      displayName: 'Publish build artifacts'
+      inputs:
+        pathToPublish: '$(Build.ArtifactStagingDirectory)'
+        artifactName: 'drop'
+        publishLocation: 'Container'
+
+- stage: Deploy
+  displayName: 'Deploy Stage'
+  dependsOn: Build
+  condition: and(succeeded(), eq(variables['Build.SourceBranch'], 'refs/heads/main'))
+  jobs:
+  - deployment: Deploy
+    displayName: 'Deploy to Azure'
+    environment: 'production'
+    pool:
+      vmImage: $(vmImageName)
+    strategy:
+      runOnce:
+        deploy:
+          steps:
+          - task: AzureWebApp@1
+            displayName: 'Deploy to Azure Web App'
+            inputs:
+              azureSubscription: $(azureSubscription)
+              appType: 'webApp'
+              appName: $(webAppName)
+              package: '$(Pipeline.Workspace)/drop/*.zip'
+              deploymentMethod: 'auto'
+              
+              # Application settings for Azure App Service
+              appSettings: |
+                -ASPNETCORE_ENVIRONMENT "Production"
+                -ConnectionStrings:DefaultConnection "$(DatabaseConnectionString)"
+                -JwtSettings:SecretKey "$(JwtSecretKey)"
+                -JwtSettings:Issuer "TodoAPI-Production" 
+                -JwtSettings:Audience "TodoAPIUsers-Production"
+                -PasswordSettings:BCryptWorkFactor "14"
+                -PasswordSettings:Argon2Parallelism "8"
+                -PasswordSettings:Argon2Iterations "4"
+                -PasswordSettings:Argon2Memory "131072"
+                -PasswordSettings:PasswordExpirationDays "60"
+
+          - task: AzureAppServiceManage@0
+            displayName: 'Restart Azure Web App'
+            inputs:
+              azureSubscription: $(azureSubscription)
+              WebAppName: $(webAppName)
+              Action: 'Restart web app'
+
+# Optional: Health check after deployment
+- stage: HealthCheck
+  displayName: 'Health Check Stage'
+  dependsOn: Deploy
+  condition: succeeded()
+  jobs:
+  - job: HealthCheck
+    displayName: 'Verify Deployment'
+    pool:
+      vmImage: $(vmImageName)
+    steps:
+    - task: PowerShell@2
+      displayName: 'Health Check API'
+      inputs:
+        targetType: 'inline'
+        script: |
+          $healthUrl = "https://$(webAppName).azurewebsites.net/health"
+          $apiInfoUrl = "https://$(webAppName).azurewebsites.net/"
+          
+          Write-Host "Testing health endpoint: $healthUrl"
+          
+          # Wait for app to start
+          Start-Sleep -Seconds 30
+          
+          try {
+            $healthResponse = Invoke-RestMethod -Uri $healthUrl -Method GET -TimeoutSec 30
+            Write-Host "Health Check Response: $healthResponse"
+            
+            $apiResponse = Invoke-RestMethod -Uri $apiInfoUrl -Method GET -TimeoutSec 30
+            Write-Host "API Info Response: $($apiResponse | ConvertTo-Json -Depth 3)"
+            
+            Write-Host "✅ Deployment verification successful!"
+          }
+          catch {
+            Write-Error "❌ Health check failed: $($_.Exception.Message)"
+            exit 1
+          }
+        failOnStderr: true
+
+# Variable groups needed in Azure DevOps Library:
+# - TodoAPI-Production
+#   - DatabaseConnectionString: "Server=your-server;Database=todoapi;Uid=user;Pwd=password;"
+#   - JwtSecretKey: "your-super-secure-jwt-secret-key-for-production"

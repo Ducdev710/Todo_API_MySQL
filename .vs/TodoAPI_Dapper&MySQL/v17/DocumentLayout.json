@@ -1,0 +1,530 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|c:\\users\\lenovo\\source\\repos\\todoapi_dapper\u0026mysql\\todoapi_dapper\u0026mysql\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}|",
+      "RelativeMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|solutionrelative:todoapi_dapper\u0026mysql\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|c:\\users\\lenovo\\source\\repos\\todoapi_dapper\u0026mysql\\todoapi_dapper\u0026mysql\\azure-pipelines.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|solutionrelative:todoapi_dapper\u0026mysql\\azure-pipelines.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|c:\\users\\lenovo\\source\\repos\\todoapi_dapper\u0026mysql\\todoapi_dapper\u0026mysql\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|",
+      "RelativeMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|solutionrelative:todoapi_dapper\u0026mysql\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|c:\\users\\lenovo\\source\\repos\\todoapi_dapper\u0026mysql\\todoapi_dapper\u0026mysql\\appsettings.production.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|solutionrelative:todoapi_dapper\u0026mysql\\appsettings.production.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|c:\\users\\lenovo\\source\\repos\\todoapi_dapper\u0026mysql\\todoapi_dapper\u0026mysql\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|solutionrelative:todoapi_dapper\u0026mysql\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|c:\\users\\lenovo\\source\\repos\\todoapi_dapper\u0026mysql\\todoapi_dapper\u0026mysql\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|solutionrelative:todoapi_dapper\u0026mysql\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|c:\\users\\lenovo\\source\\repos\\todoapi_dapper\u0026mysql\\todoapi_dapper\u0026mysql\\services\\ipasswordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|solutionrelative:todoapi_dapper\u0026mysql\\services\\ipasswordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|c:\\users\\lenovo\\source\\repos\\todoapi_dapper\u0026mysql\\todoapi_dapper\u0026mysql\\services\\passwordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|solutionrelative:todoapi_dapper\u0026mysql\\services\\passwordservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|c:\\users\\lenovo\\source\\repos\\todoapi_dapper\u0026mysql\\todoapi_dapper\u0026mysql\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|solutionrelative:todoapi_dapper\u0026mysql\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|c:\\users\\lenovo\\source\\repos\\todoapi_dapper\u0026mysql\\todoapi_dapper\u0026mysql\\models\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|solutionrelative:todoapi_dapper\u0026mysql\\models\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|c:\\users\\lenovo\\source\\repos\\todoapi_dapper\u0026mysql\\todoapi_dapper\u0026mysql\\extensions\\errorresponseextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|solutionrelative:todoapi_dapper\u0026mysql\\extensions\\errorresponseextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|c:\\users\\lenovo\\source\\repos\\todoapi_dapper\u0026mysql\\todoapi_dapper\u0026mysql\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|solutionrelative:todoapi_dapper\u0026mysql\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|c:\\users\\lenovo\\source\\repos\\todoapi_dapper\u0026mysql\\todoapi_dapper\u0026mysql\\middleware\\modelvalidationmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|solutionrelative:todoapi_dapper\u0026mysql\\middleware\\modelvalidationmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|c:\\users\\lenovo\\source\\repos\\todoapi_dapper\u0026mysql\\todoapi_dapper\u0026mysql\\middleware\\globalexceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|solutionrelative:todoapi_dapper\u0026mysql\\middleware\\globalexceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|c:\\users\\lenovo\\source\\repos\\todoapi_dapper\u0026mysql\\todoapi_dapper\u0026mysql\\models\\errorresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|solutionrelative:todoapi_dapper\u0026mysql\\models\\errorresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|c:\\users\\lenovo\\source\\repos\\todoapi_dapper\u0026mysql\\todoapi_dapper\u0026mysql\\controllers\\healthcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|solutionrelative:todoapi_dapper\u0026mysql\\controllers\\healthcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|c:\\users\\lenovo\\source\\repos\\todoapi_dapper\u0026mysql\\todoapi_dapper\u0026mysql\\controllers\\todoitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|solutionrelative:todoapi_dapper\u0026mysql\\controllers\\todoitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|c:\\users\\lenovo\\source\\repos\\todoapi_dapper\u0026mysql\\todoapi_dapper\u0026mysql\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|solutionrelative:todoapi_dapper\u0026mysql\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|c:\\users\\lenovo\\source\\repos\\todoapi_dapper\u0026mysql\\todoapi_dapper\u0026mysql\\models\\healthcheckresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|solutionrelative:todoapi_dapper\u0026mysql\\models\\healthcheckresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|c:\\users\\lenovo\\source\\repos\\todoapi_dapper\u0026mysql\\todoapi_dapper\u0026mysql\\dtos\\todoitemdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|solutionrelative:todoapi_dapper\u0026mysql\\dtos\\todoitemdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|c:\\users\\lenovo\\source\\repos\\todoapi_dapper\u0026mysql\\todoapi_dapper\u0026mysql\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|solutionrelative:todoapi_dapper\u0026mysql\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|c:\\users\\lenovo\\source\\repos\\todoapi_dapper\u0026mysql\\todoapi_dapper\u0026mysql\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|solutionrelative:todoapi_dapper\u0026mysql\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|c:\\users\\lenovo\\source\\repos\\todoapi_dapper\u0026mysql\\todoapi_dapper\u0026mysql\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|solutionrelative:todoapi_dapper\u0026mysql\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|c:\\users\\lenovo\\source\\repos\\todoapi_dapper\u0026mysql\\todoapi_dapper\u0026mysql\\extensions\\controllerextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|solutionrelative:todoapi_dapper\u0026mysql\\extensions\\controllerextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|c:\\users\\lenovo\\source\\repos\\todoapi_dapper\u0026mysql\\todoapi_dapper\u0026mysql\\repositories\\todoitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|solutionrelative:todoapi_dapper\u0026mysql\\repositories\\todoitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|c:\\users\\lenovo\\source\\repos\\todoapi_dapper\u0026mysql\\todoapi_dapper\u0026mysql\\repositories\\itodoitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|solutionrelative:todoapi_dapper\u0026mysql\\repositories\\itodoitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|c:\\users\\lenovo\\source\\repos\\todoapi_dapper\u0026mysql\\todoapi_dapper\u0026mysql\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|solutionrelative:todoapi_dapper\u0026mysql\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|c:\\users\\lenovo\\source\\repos\\todoapi_dapper\u0026mysql\\todoapi_dapper\u0026mysql\\models\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|solutionrelative:todoapi_dapper\u0026mysql\\models\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|c:\\users\\lenovo\\source\\repos\\todoapi_dapper\u0026mysql\\todoapi_dapper\u0026mysql\\exceptions\\businessexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|solutionrelative:todoapi_dapper\u0026mysql\\exceptions\\businessexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|c:\\users\\lenovo\\source\\repos\\todoapi_dapper\u0026mysql\\todoapi_dapper\u0026mysql\\exceptions\\baseexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|solutionrelative:todoapi_dapper\u0026mysql\\exceptions\\baseexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|c:\\users\\lenovo\\source\\repos\\todoapi_dapper\u0026mysql\\todoapi_dapper\u0026mysql\\services\\ijwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{446E055E-63EE-4B87-9BDE-D5ED82484A40}|TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL.csproj|solutionrelative:todoapi_dapper\u0026mysql\\services\\ijwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\.gitignore",
+              "RelativeDocumentMoniker": "TodoAPI_Dapper\u0026MySQL\\.gitignore",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\.gitignore",
+              "RelativeToolTip": "TodoAPI_Dapper\u0026MySQL\\.gitignore",
+              "ViewState": "AgIAACcBAAAAAAAAAAAswFABAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-09-17T07:56:51.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "azure-pipelines.yml",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\azure-pipelines.yml",
+              "RelativeDocumentMoniker": "TodoAPI_Dapper\u0026MySQL\\azure-pipelines.yml",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\azure-pipelines.yml",
+              "RelativeToolTip": "TodoAPI_Dapper\u0026MySQL\\azure-pipelines.yml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAKYAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2025-09-17T07:58:22.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.Production.json",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\appsettings.Production.json",
+              "RelativeDocumentMoniker": "TodoAPI_Dapper\u0026MySQL\\appsettings.Production.json",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\appsettings.Production.json",
+              "RelativeToolTip": "TodoAPI_Dapper\u0026MySQL\\appsettings.Production.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-17T07:58:57.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApiResponse.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Models\\ApiResponse.cs",
+              "RelativeDocumentMoniker": "TodoAPI_Dapper\u0026MySQL\\Models\\ApiResponse.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Models\\ApiResponse.cs",
+              "RelativeToolTip": "TodoAPI_Dapper\u0026MySQL\\Models\\ApiResponse.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAywE0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T03:29:39.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IPasswordService.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Services\\IPasswordService.cs",
+              "RelativeDocumentMoniker": "TodoAPI_Dapper\u0026MySQL\\Services\\IPasswordService.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Services\\IPasswordService.cs",
+              "RelativeToolTip": "TodoAPI_Dapper\u0026MySQL\\Services\\IPasswordService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T04:00:03.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\README.md",
+              "RelativeDocumentMoniker": "TodoAPI_Dapper\u0026MySQL\\README.md",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\README.md",
+              "RelativeToolTip": "TodoAPI_Dapper\u0026MySQL\\README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQBAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-09-17T07:57:42.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "TodoAPI_Dapper\u0026MySQL\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "TodoAPI_Dapper\u0026MySQL\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANgBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T03:51:52.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Program.cs",
+              "RelativeDocumentMoniker": "TodoAPI_Dapper\u0026MySQL\\Program.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Program.cs",
+              "RelativeToolTip": "TodoAPI_Dapper\u0026MySQL\\Program.cs",
+              "ViewState": "AgIAAA8BAAAAAAAAAAAAAEIBAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T03:00:59.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PasswordService.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Services\\PasswordService.cs",
+              "RelativeDocumentMoniker": "TodoAPI_Dapper\u0026MySQL\\Services\\PasswordService.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Services\\PasswordService.cs",
+              "RelativeToolTip": "TodoAPI_Dapper\u0026MySQL\\Services\\PasswordService.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAADwv2wAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T04:00:13.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\appsettings.json",
+              "RelativeDocumentMoniker": "TodoAPI_Dapper\u0026MySQL\\appsettings.json",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\appsettings.json",
+              "RelativeToolTip": "TodoAPI_Dapper\u0026MySQL\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-10T03:01:15.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "GlobalExceptionMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Middleware\\GlobalExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "TodoAPI_Dapper\u0026MySQL\\Middleware\\GlobalExceptionMiddleware.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Middleware\\GlobalExceptionMiddleware.cs",
+              "RelativeToolTip": "TodoAPI_Dapper\u0026MySQL\\Middleware\\GlobalExceptionMiddleware.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAwwGMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T08:34:59.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ErrorResponseExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Extensions\\ErrorResponseExtensions.cs",
+              "RelativeDocumentMoniker": "TodoAPI_Dapper\u0026MySQL\\Extensions\\ErrorResponseExtensions.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Extensions\\ErrorResponseExtensions.cs",
+              "RelativeToolTip": "TodoAPI_Dapper\u0026MySQL\\Extensions\\ErrorResponseExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T03:48:21.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ModelValidationMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Middleware\\ModelValidationMiddleware.cs",
+              "RelativeDocumentMoniker": "TodoAPI_Dapper\u0026MySQL\\Middleware\\ModelValidationMiddleware.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Middleware\\ModelValidationMiddleware.cs",
+              "RelativeToolTip": "TodoAPI_Dapper\u0026MySQL\\Middleware\\ModelValidationMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T08:36:09.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "TodoAPI_Dapper\u0026MySQL\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "TodoAPI_Dapper\u0026MySQL\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAUwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T03:06:24.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ErrorResponse.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Models\\ErrorResponse.cs",
+              "RelativeDocumentMoniker": "TodoAPI_Dapper\u0026MySQL\\Models\\ErrorResponse.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Models\\ErrorResponse.cs",
+              "RelativeToolTip": "TodoAPI_Dapper\u0026MySQL\\Models\\ErrorResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T03:41:06.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "HealthController.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Controllers\\HealthController.cs",
+              "RelativeDocumentMoniker": "TodoAPI_Dapper\u0026MySQL\\Controllers\\HealthController.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Controllers\\HealthController.cs",
+              "RelativeToolTip": "TodoAPI_Dapper\u0026MySQL\\Controllers\\HealthController.cs",
+              "ViewState": "AgIAAG8BAAAAAAAAAAAtwHsBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T02:44:09.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TodoItemsController.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Controllers\\TodoItemsController.cs",
+              "RelativeDocumentMoniker": "TodoAPI_Dapper\u0026MySQL\\Controllers\\TodoItemsController.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Controllers\\TodoItemsController.cs",
+              "RelativeToolTip": "TodoAPI_Dapper\u0026MySQL\\Controllers\\TodoItemsController.cs",
+              "ViewState": "AgIAAMsBAAAAAAAAAAAnwO0BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T03:52:05.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "TodoAPI_Dapper\u0026MySQL\\Services\\JwtService.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Services\\JwtService.cs",
+              "RelativeToolTip": "TodoAPI_Dapper\u0026MySQL\\Services\\JwtService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T03:50:49.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "HealthCheckResponse.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Models\\HealthCheckResponse.cs",
+              "RelativeDocumentMoniker": "TodoAPI_Dapper\u0026MySQL\\Models\\HealthCheckResponse.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Models\\HealthCheckResponse.cs",
+              "RelativeToolTip": "TodoAPI_Dapper\u0026MySQL\\Models\\HealthCheckResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T02:48:53.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TodoItemDtos.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\DTOs\\TodoItemDtos.cs",
+              "RelativeDocumentMoniker": "TodoAPI_Dapper\u0026MySQL\\DTOs\\TodoItemDtos.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\DTOs\\TodoItemDtos.cs",
+              "RelativeToolTip": "TodoAPI_Dapper\u0026MySQL\\DTOs\\TodoItemDtos.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAQwDsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T02:58:16.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AuthDtos.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\DTOs\\AuthDtos.cs",
+              "RelativeDocumentMoniker": "TodoAPI_Dapper\u0026MySQL\\DTOs\\AuthDtos.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\DTOs\\AuthDtos.cs",
+              "RelativeToolTip": "TodoAPI_Dapper\u0026MySQL\\DTOs\\AuthDtos.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAcwIQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T03:10:16.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Repositories\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "TodoAPI_Dapper\u0026MySQL\\Repositories\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Repositories\\IUserRepository.cs",
+              "RelativeToolTip": "TodoAPI_Dapper\u0026MySQL\\Repositories\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAMwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T02:48:07.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ControllerExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Extensions\\ControllerExtensions.cs",
+              "RelativeDocumentMoniker": "TodoAPI_Dapper\u0026MySQL\\Extensions\\ControllerExtensions.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Extensions\\ControllerExtensions.cs",
+              "RelativeToolTip": "TodoAPI_Dapper\u0026MySQL\\Extensions\\ControllerExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T02:37:43.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "TodoAPI_Dapper\u0026MySQL\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "TodoAPI_Dapper\u0026MySQL\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAADwv1YAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T03:06:03.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "TodoItem.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Models\\TodoItem.cs",
+              "RelativeDocumentMoniker": "TodoAPI_Dapper\u0026MySQL\\Models\\TodoItem.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Models\\TodoItem.cs",
+              "RelativeToolTip": "TodoAPI_Dapper\u0026MySQL\\Models\\TodoItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T03:46:58.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Models\\User.cs",
+              "RelativeDocumentMoniker": "TodoAPI_Dapper\u0026MySQL\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Models\\User.cs",
+              "RelativeToolTip": "TodoAPI_Dapper\u0026MySQL\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T03:05:25.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ITodoItemRepository.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Repositories\\ITodoItemRepository.cs",
+              "RelativeDocumentMoniker": "TodoAPI_Dapper\u0026MySQL\\Repositories\\ITodoItemRepository.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Repositories\\ITodoItemRepository.cs",
+              "RelativeToolTip": "TodoAPI_Dapper\u0026MySQL\\Repositories\\ITodoItemRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T03:50:56.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "TodoItemRepository.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Repositories\\TodoItemRepository.cs",
+              "RelativeDocumentMoniker": "TodoAPI_Dapper\u0026MySQL\\Repositories\\TodoItemRepository.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Repositories\\TodoItemRepository.cs",
+              "RelativeToolTip": "TodoAPI_Dapper\u0026MySQL\\Repositories\\TodoItemRepository.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAjwJsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T03:51:00.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "BaseException.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Exceptions\\BaseException.cs",
+              "RelativeDocumentMoniker": "TodoAPI_Dapper\u0026MySQL\\Exceptions\\BaseException.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Exceptions\\BaseException.cs",
+              "RelativeToolTip": "TodoAPI_Dapper\u0026MySQL\\Exceptions\\BaseException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T08:34:44.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "BusinessException.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Exceptions\\BusinessException.cs",
+              "RelativeDocumentMoniker": "TodoAPI_Dapper\u0026MySQL\\Exceptions\\BusinessException.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Exceptions\\BusinessException.cs",
+              "RelativeToolTip": "TodoAPI_Dapper\u0026MySQL\\Exceptions\\BusinessException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T08:34:49.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IJwtService.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Services\\IJwtService.cs",
+              "RelativeDocumentMoniker": "TodoAPI_Dapper\u0026MySQL\\Services\\IJwtService.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\source\\repos\\TodoAPI_Dapper\u0026MySQL\\TodoAPI_Dapper\u0026MySQL\\Services\\IJwtService.cs",
+              "RelativeToolTip": "TodoAPI_Dapper\u0026MySQL\\Services\\IJwtService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T03:50:44.364Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
